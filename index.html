@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frox Ads AI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+            width: 100%;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            text-align: center;
+        }
+        
+        p {
+            color: #666;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        div {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        button:hover {
+            transform: translateY(-2px);
+        }
+        
+        #output {
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        
+        #output h3 {
+            color: #667eea;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+        
+        #output p {
+            color: #555;
+            text-align: left;
+        }
+        
+        footer {
+            margin-top: 40px;
+            color: white;
+            text-align: center;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<section>
+
+<div>
+
+<h1>Frox Ads AI</h1>
+
+<p>Generate smart advertisements and marketing ideas in seconds</p>
+
+<div>
+<label for="business">Business Name:</label>
+<input type="text" id="business" placeholder="Enter your business name">
+</div>
+
+<div>
+<label for="product">Product/Service:</label>
+<input type="text" id="product" placeholder="Enter your product or service">
+</div>
+
+<button onclick="generateAd()">Generate Ad</button>
+
+<div id="output" style="display:none;"></div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Frox Ads AI • Built by Aryan
+</footer>
+
+<script>
+
+function generateAd(){
+
+let business=document.getElementById("business").value;
+let product=document.getElementById("product").value;
+
+if(!business || !product) {
+    alert("Please fill in all fields!");
+    return;
+}
+
+let output=document.getElementById("output");
+
+output.style.display="block";
+
+output.innerHTML=`
+<h3>Advertisement</h3>
+<p>🚀 Discover ${product} with ${business}. Grow faster and reach more customers today!</p>
+
+<h3>Social Media Post</h3>
+<p>🔥 Exciting news! ${business} is helping customers with ${product}. #Startup #Growth #Business</p>
+
+<h3>Marketing Idea</h3>
+<p>Run Instagram reels and local influencer campaigns to promote ${product}.</p>
+`;
+}
+
+</script>
+
+</body>
+</html>
